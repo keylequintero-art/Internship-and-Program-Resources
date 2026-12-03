@@ -1,6 +1,6 @@
 /*MAIN PAGE*/
 h2{
-	font-size: 27px;
+	font-size: 60px;
 	font-family: "Poppins"
 }
 
@@ -10,3 +10,33 @@ body{
 	
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container{
+	height: 100%
+	display: grid;
+	grid-template-columns: repeat(3, 150px);
+	grid-template-rows: repeat(3, 150px);
+	justify content space evenly;
+	
+}
+
+/*display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	flex-wrap: wrap;
+	
+	gap: 1em;*/
+
+#title{
+	
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0; 
+	font-size: 50px; /* or values like 36px, 200%, 5vw */
+}
